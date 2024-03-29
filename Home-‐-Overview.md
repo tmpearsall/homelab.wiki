@@ -1,0 +1,7 @@
+My experience with the various software deployed in the homelab. It isn't meant to be an installation overview - there a plenty of those out there - or a feature by feature in depth view. For all the contributors building the software I am relying upon please don't be offended. This is just my take.
+
+Over time, as the custom software stack grows, I anticipate that the current readme will move to this page. Feedback welcome (although it might be ignored or I might be slow to respond). 
+
+### **Let's begin!**
+
+* 
