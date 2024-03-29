@@ -1,0 +1,1 @@
+All musing contained herein are my own
