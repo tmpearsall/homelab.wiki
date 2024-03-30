@@ -5,3 +5,6 @@ In the "more is too much" category, it seems like there are too many ways to con
 In the "not enough is too little" category, I find the error messages opaque and difficult to resolve. This is opacity is exacerbated by what I view as poor client tools, partially due to "more it too much" which is likely the result of Samba's (long) evolution. Personally, I don't want/need to make the decision to split global configuration from share configurations. Or know when I should do one or the other. This flexibility makes it difficult to follow any tutorial because it all comes down to admin choice (which might be why I like Rails/Ruby as a dev environment - let me decide when the decision is meaningful to the outcome).
 
 Having said all that, I did manage to configure Samba as a fairly open common shared storage in step 1. Seems to be working well for its purpose over the last 24 hrs (March 29-30, 2024) but I'll keep you posted. Step 2 will be to create home directors and enable time machine backups.   
+
+
+[Home](https://github.com/tmpearsall/homelab/wiki)
