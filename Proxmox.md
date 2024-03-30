@@ -3,3 +3,6 @@ In all candor, Proxmox is partially in the homelab because it was the first open
 Actually, I installed it 3 times - all of which were necessitated by me. After attempt 1, I decided I wanted to use a different file system. After attempt 2, I decided I didn't like the layout of ZFS. Attempt 3, seems like a keeper but one never knows... 
 
 Presently, Proxmox is hosting [Ubuntu Server](https://ubuntu.com/download/server), [Ubuntu Desktop](https://ubuntu.com/download/desktop) and [KaOS](https://kaosx.us). Will likely deploy 2-3 additional VMs, possibly 6-7 as I am not a fan of containers which would be the other deployment choice for some software. The community has proven to be active and helpful, the UI extensive, and the documentation thorough. Each installation has been drama free (that is high praise from me). Everything is great thus far.
+
+
+[Home](https://github.com/tmpearsall/homelab/wiki)
