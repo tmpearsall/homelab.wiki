@@ -1,0 +1,3 @@
+Spent much of today installing Postgresql on Ubuntu. Actually that is not fair, I spent much of the day _configuring_ Postgresql for remote access from a macOS client. So call it post installation server and client configuration.
+
+On the server side, the steps are well documented and straightforward: allow external connections (edit /etc/postgresql/*/main/**postgresql.conf** and /etc/postgresql/*/main/**pg_hba**.conf where * = version number of Postgresql) and allow the firewall port (sudo ufo allow **5432/tcp**). 
