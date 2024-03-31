@@ -17,3 +17,4 @@ Over time, as the custom software stack grows, I anticipate that the current rea
 * [Pi-hole](https://github.com/tmpearsall/homelab/wiki/Pi%E2%80%90hole)
 * [Proxmox](https://github.com/tmpearsall/homelab/wiki/Proxmox)
 * [Samba](https://github.com/tmpearsall/homelab/wiki/SAMBA)
+* [Postgresql](https://github.com/tmpearsall/homelab/wiki/Postgresql)
