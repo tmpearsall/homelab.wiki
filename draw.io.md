@@ -2,3 +2,5 @@ Although not strictly part of the homelab, I've started (as in yesterday, April 
 
 Started with the mind mapping template. Interface is slick and fast. Liking it thus far.
 
+
+[Home](https://github.com/tmpearsall/homelab/wiki)
