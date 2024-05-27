@@ -4,7 +4,8 @@ I decided to run Pi-Hole in a VM on Proxmox. Migrated DNS and DHCP off of [pfSen
 
 Insights provided by the data captured are interesting. Not sure what I am going to do with them yet. As an example the number of times devices call somewhere (I assume home) on a daily basis is higher than even I expected. On a related note, I can kinda get my head around software that wants an internet connection (mainly for setup and updates) but I cannot understand software that requires a connection and a public IP (Looking at you [Nextcloud](https://nextcloud.com)) to function. While I am not trying to hide my network, all the addresses are private and I run my own, internal, DNS. Plan on setting up an internal CA. DO NOT plan on jumping through hoops for software that I have no intention of using when not physically on my network. Not a Pi-hole issue, more of a mine set really in certain parts of the community. Guess I digressed again. 
 
-<h3>Update 05-27-2024</h3>
+<br><b>Update 05-27-2024</b></br>
+
 Reversed the decision to run Pi-Hole in a VM after I couldn't do maintenance on Proxmox with losing internet access. In the process of migrating Pi-Hole to dedicated hardware. Will leave the VM instance in place as a fallback.  
 
 <br></br>
