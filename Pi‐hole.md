@@ -6,7 +6,7 @@ Insights provided by the data captured are interesting. Not sure what I am going
 
 <br><b>Update 05-27-2024</b></br>
 
-Reversed the decision to run Pi-Hole in a VM after I couldn't do maintenance on Proxmox with losing internet access. In the process of migrating Pi-Hole to dedicated hardware. Will leave the VM instance in place as a fallback.  
+Reversed the decision to run Pi-hole in a VM after I couldn't do maintenance on Proxmox with losing internet access. In the process of migrating Pi-hole to dedicated hardware. Will leave the VM instance in place as a fallback.  
 
 <br></br>
 
