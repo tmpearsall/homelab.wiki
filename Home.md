@@ -11,6 +11,14 @@ Note: I purchased all of the hardware and selected all of the software myself, n
 
 Over time, as the custom software stack grows, I anticipate that the current readme will move to this page. Feedback welcome (although it might be ignored or I might be slow to respond). Be warned, while these musings are not exactly stream of consciousness, I am not writing and editing them offline. Will strive to be cogent but striving is not a guarantee. 
 
+<br/>
+
+**Update 05-27-2024**
+
+I tend to buy older, used gear for the homelab infrastructure - network switches, enterprise servers and mini desktops. With one exception, GPU machines have been custom built workstations. They are normally powered off unless in use whereas the infrastructure is expected to run 24/7.  I mention this because it provides some insight into how I think about the equipment in my homelab. 
+
+<br></br>
+
 ### **Let's begin!**
 
 * [pfSense](https://github.com/tmpearsall/homelab/wiki/pfSense)
