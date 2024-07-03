@@ -19,6 +19,11 @@ I tend to buy older, used gear for the homelab infrastructure - network switches
 
 <br></br>
 
+**Update 07-03-2024**
+
+Life was busy in June, hence no updates. Going to attempt to makeup for that over the next few days. Most of the changes to the homelab have been on the software side, although it seems that the ethernet port on one of the HP's is no longer working. Will keep you posted as I learn more.
+<br></br>
+ 
 ### **Let's begin!**
 
 * [pfSense](https://github.com/tmpearsall/homelab/wiki/pfSense)
@@ -27,3 +32,4 @@ I tend to buy older, used gear for the homelab infrastructure - network switches
 * [Samba](https://github.com/tmpearsall/homelab/wiki/SAMBA)
 * [Postgresql](https://github.com/tmpearsall/homelab/wiki/Postgresql)
 * [draw.io](https://github.com/tmpearsall/homelab/wiki/draw.io)
+* [Caddy](https://github.com/tmpearsall/homelab/wiki/Caddy)
