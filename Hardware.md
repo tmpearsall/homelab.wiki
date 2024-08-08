@@ -38,6 +38,7 @@ Overview of my ever evolving homelab. Devices, Software, Network, and Appliances
 | Tensorbook | Ubuntu 22.04     | Lambda Stack  | 3080 Max-Q | 10G, WiFi  |
 | ROG STRIX  | Windows 11       | Rufus         | RTX 3070   | 2.5G, WiFi |
 | X1C        | Bambu Lab        | Studio, Handy | N/A        | WiFi       |
+| P1S | Bambu Lab | Studio, Handy | N/A | WiFi |
 | Philips Hue |  Bridge v2.0 | N/A | N/A | 100M, WiFi, Zigbee |
 
 
