@@ -1,0 +1,1 @@
+[Hardware](https://github.com/tmpearsall/homelab/wiki/Hardware)
