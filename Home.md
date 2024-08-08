@@ -12,13 +12,4 @@ Life was busy in June, hence no updates. Going to attempt to makeup for that ove
 
 Moved the hardware section to the wiki. Added 2 Zimaboards to the homelab to replace the current DNS servers. Exposed, and promptly, closed first publicly accessible website. Need to tighten up security! Decided to segment the network with VLANs.
   
-### **Details**
-
-* [Hardware](https://github.com/tmpearsall/homelab/wiki/Hardware)
-* [pfSense](https://github.com/tmpearsall/homelab/wiki/pfSense)
-* [Pi-hole](https://github.com/tmpearsall/homelab/wiki/Pi%E2%80%90hole)
-* [Proxmox](https://github.com/tmpearsall/homelab/wiki/Proxmox)
-* [Samba](https://github.com/tmpearsall/homelab/wiki/SAMBA)
-* [Postgresql](https://github.com/tmpearsall/homelab/wiki/Postgresql)
-* [draw.io](https://github.com/tmpearsall/homelab/wiki/draw.io)
-* [Caddy](https://github.com/tmpearsall/homelab/wiki/Caddy)
+### **Navigate to details from the sidebar**
